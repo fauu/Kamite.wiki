@@ -1,4 +1,4 @@
-# Anime / video
+# Anime/video
 
 <dl>
   <dt><a href="https://ripose-jp.github.io/Memento/">Memento</a></dt>
