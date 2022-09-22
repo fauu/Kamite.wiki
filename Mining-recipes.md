@@ -9,7 +9,7 @@ Kamite’s history window before pressing <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
 [Anki]: https://apps.ankiweb.net/
 
-##### Troubleshooting “ERR: Line not found…”
+## Troubleshooting “ERR: Line not found…”
 
 Sometimes this error can be caused by a slight formatting correction that Kamite
 can apply to incoming text. However, every time Kamite makes such modifications,
@@ -24,7 +24,7 @@ The corrections on the side of Kamite can also be disabled by setting the
 If the error persists, make sure you are copying the entire chunk, or, if there
 are multiple of them, that they are consecutive in the video’s subtitles.
 
-##### For Wayland users
+## For Wayland users
 
 Anacreon’s mpv script needs a slight modification to work on Wayland. In
 function `get_clipboard()`, replace
