@@ -33,5 +33,9 @@ that will execute the Anki Screenshot script, supplying it with Kamite’s
 `effectiveText` (see
 [Custom commands](/fauu/Kamite/#custom-commands-launching-external-executables)).
 
+When using the script for visual novels / games, you may supply an appropriate
+screen area definition, so that the game’s display area does not have to be
+selected manually each time for the screenshot (use the script’s `-g` option).
+
 See near the top of the script file for the list of required dependencies and
 for the configuration options.
