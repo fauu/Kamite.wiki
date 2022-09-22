@@ -9,8 +9,8 @@ to the latest Anki card.
 
 The script also takes an optional parameter whose value will be inserted into
 the latest card’s Sentence field. This can be used to automatically update the
-card with text present in Kamite. Below is a [config](#config) excerpt
-illustrating how to achieve this.
+card with text present in Kamite. Below is a [config](/fauu/Kamite/#config)
+excerpt illustrating how to achieve this.
 
 ```sh
 commands {
