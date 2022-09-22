@@ -1,6 +1,6 @@
 # Screenshot script (Linux/wlroots and Xorg)
 
-The [`contrib/anki-screenshot.sh`](/contrib/anki-screenshot.sh) script (for
+The [`/fauu/Kamite/contrib/anki-screenshot.sh`](/contrib/anki-screenshot.sh) script (for
 Linux/wlroots and Xorg) is convenient for enhancing mined cards with images. 
 When executed, it uses an external program to take a screenshot of a
 screen area (either user-selected or defined earlier), scales it down to a
