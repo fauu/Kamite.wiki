@@ -1,5 +1,18 @@
 # Anime / video
 
+<dl>
+  <dt><a href="https://ripose-jp.github.io/Memento/">Memento</a></dt>
+  <dd>An mpv-based video player that includes Yomichan-like dictionary lookup
+  integrated right within the subtitle overlay as well as Anki support.</dd>
+  <dt><a href="https://github.com/animebook/animebook.github.io">Animebook</a></dt>
+  <dd>An in-browser video player which allows easy Yomichan lookups and Anki
+  card enhancement.</dd>
+  <dt><a href="https://github.com/killergerbah/asbplayer">asbplayer</a></dt>
+  <dd>A browser-based media player for subtitle sentence mining. Supports
+  various video streaming websites directly.</dd>
+  <dt><a href="https://github.com/marisukukise/japReader">japReader</a></dt>
+  <dd>A pop-up dictionary program that can track known words.</dd>
+</dl>
 
 # Manga
 
