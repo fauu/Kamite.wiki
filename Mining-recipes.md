@@ -1,6 +1,6 @@
 # Screenshot script (Linux/wlroots and Xorg)
 
-The [`contrib/anki-screenshot.sh`](/fauu/Kamite/contrib/anki-screenshot.sh) script (for
+The [`contrib/anki-screenshot.sh`](/fauu/Kamite/blob/master/contrib/anki-screenshot.sh) script (for
 Linux/wlroots and Xorg) is convenient for enhancing mined cards with images. 
 When executed, it uses an external program to take a screenshot of a
 screen area (either user-selected or defined earlier), scales it down to a
@@ -31,7 +31,7 @@ CUSTOM_COMMANDS {
 This configuration will add a button labeled “ASS” to the command palette
 that will execute the Anki Screenshot script, supplying it with Kamite’s
 `effectiveText` (see
-[Custom commands](https://github.com/fauu/Kamite/#custom-commands-launching-external-executables)).
+[Custom commands](/fauu/Kamite/#custom-commands-launching-external-executables)).
 
 See near the top of the script file for the list of required dependencies and
 for the configuration options.
