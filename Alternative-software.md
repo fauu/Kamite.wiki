@@ -1,0 +1,26 @@
+# Manga
+
+<dl>
+  <dt><a href="https://github.com/kha-white/mokuro">mokuro</a></dt>
+  <dd>Takes manga images and generates HTML files where detected text blocks
+  are overlaid with selectable text as recognized by “Manga OCR”, allowing for
+  direct lookup with pop-up dictionaries.</dd>
+  <dt><a href="https://wonderwize.github.io/mangareader/">Mangareader</a></dt>
+  <dd>An in-browser manga reader with built-in support for OCR-ing selected
+  regions using an online API backed by “Manga OCR”. Can be used in tandem with
+  Kamite with the help of the Clipboard Inserter browser extension.</dd>
+  <dt><a href="https://github.com/bluaxees/Cloe">Cloe</a></dt>
+  <dd>OCRs a screen selection to clipboard using “Manga OCR”.</dd>
+  <dt><a href="https://github.com/bluaxees/Poricom">Poricom</a></dt>
+  <dd>Manga reader with built-in “Manga OCR” and Tesseract support. Can
+  also be used to capture text from external programs.</dd>
+  <dt><a href="https://github.com/rampaa/JL">JL</a></dt>
+  <dd>A pop-up dictionary program for Windows with a convenient translucent UI
+  that can be displayed on top of other windows. For manga, needs a separate
+  program that can OCR to clipboard.</dd>
+  <dt><a href="https://github.com/marisukukise/japReader">japReader</a></dt>
+  <dd>A pop-up dictionary program that can track known words. For manga, needs
+  a separate OCR-to-clipboard program.</dd>
+  <dt><a href="https://github.com/Ajatt-Tools/transformers_ocr">transformers_ocr</a></dt>
+  <dd>A simple Linux/Xorg OCR-to-clipboard script using “Manga OCR”.</dd>
+</dl>
