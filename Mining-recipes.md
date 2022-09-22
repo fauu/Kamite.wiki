@@ -1,3 +1,51 @@
+# Anacreon’s mpv script
+
+Kamite works well with [Anacreon’s mpv script][anacreon-mpv] used for
+automatically enhancing [Anki] cards with video-derived content. After creating
+a card, with the script installed, simply press <kbd>Ctrl</kbd> + <kbd>C</kbd>
+in the Kamite tab, followed by <kbd>Ctrl</kbd> + <kbd>V</kbd> in the mpv window.
+If you want the card context to span not one but several chunks, select them in
+Kamite’s history window before pressing <kbd>Ctrl</kbd> + <kbd>C</kbd>.
+
+[Anki]: https://apps.ankiweb.net/
+
+##### Troubleshooting “ERR: Line not found…”
+
+Sometimes this error can be caused by a slight formatting correction that Kamite
+can apply to incoming text. However, every time Kamite makes such modifications,
+it also makes it possible to copy the original, unchanged text. In such cases,
+this is available under the “Copy original” buttons in the main and the chunk
+history action palettes or under the keyboard shortcut <kbd>Ctrl</kbd> +
+<kbd>Alt</kbd> + <kbd>C</kbd>.
+
+The corrections on the side of Kamite can also be disabled by setting the
+[config](/fauu/Kamite/#config) key `chunk.correct` to `false`.
+
+If the error persists, make sure you are copying the entire chunk, or, if there
+are multiple of them, that they are consecutive in the video’s subtitles.
+
+##### For Wayland users
+
+Anacreon’s mpv script needs a slight modification to work on Wayland. In
+function `get_clipboard()`, replace
+
+```lua
+res = utils.subprocess({ args = {
+  'xclip', '-selection', 'clipboard', '-out'
+} })
+```
+
+with
+
+```lua
+res = utils.subprocess({ args = { 'wl-paste' } })
+```
+
+This requires [wl-clipboard] to be installed.
+
+[anacreon-mpv]: https://animecards.site/minefromanime/#anacreon-mpv-script
+[wl-clipboard]: https://github.com/bugaevc/wl-clipboard
+
 # Screenshot script (Linux/wlroots and Xorg)
 
 The [`contrib/anki-screenshot.sh`](/fauu/Kamite/blob/master/contrib/anki-screenshot.sh) script (for
