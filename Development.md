@@ -44,13 +44,16 @@ dev {
 
 The config file’s shape is defined in [`config/config.spec.hocon`][config-spec]
 ([specification format reference][config-spec-ref]). This file is used as the
-basis for generating the `src/main/java/io/github/kamitejp/config/Config.java` file (not checked in to VCS),
-which therefore must be done every time the specification file changes.
-To generate the `Config.java`, run:
+basis for generating the `src/main/java/io/github/kamitejp/config/Config.java`
+source file (not checked into VCS), which therefore must be done every time the specification file changes. To generate the `Config.java`, run:
 
 ```sh
 make gen-config
 ```
+
+This also generates the `src/main/java/resources/known_config_keys.txt`
+(not checked into VCS either) that is included into the program JAR and
+used at runtime to check user’s config for unknown keys.
 
 # Code linting
 
