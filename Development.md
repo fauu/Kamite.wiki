@@ -45,7 +45,7 @@ dev {
 The config file’s shape is defined in [`config/config.spec.hocon`][config-spec]
 ([specification format reference][config-spec-ref]). This file is used as the
 basis for generating the
-[`src/main/java/io/github/kamitejp/config/Config.java`][config-java] file,
+[`src/main/java/io/github/kamitejp/config/Config.java`] file (not checked in to VCS),
 which therefore must be done every time the specification file changes.
 To generate the `Config.java`, run:
 
@@ -68,7 +68,6 @@ Typechecks the TypeScript code and lints it with eslint.
 
 [config-spec]: /fauu/Kamite/blob/master/config/config.spec.hocon
 [config-spec-ref]: https://github.com/carueda/tscfg/blob/main/README.md#configuration-spec
-[config-java]: /fauu/Kamite/blob/master/src/main/java/io/github/kamitejp/config/Config.java
 [PMD]: https://pmd.github.io/latest/
 
 # Docs
