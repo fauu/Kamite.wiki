@@ -52,7 +52,7 @@ make gen-config
 ```
 
 This also generates the `src/main/java/resources/known_config_keys.txt`
-(not checked into VCS either) that is included into the program JAR and
+file (not checked into VCS either) that is included into the program JAR and
 used at runtime to check user’s config for unknown keys.
 
 # Code linting
