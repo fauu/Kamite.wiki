@@ -1,7 +1,7 @@
 # Technology
 
 The backend (including the control window GUI) is built with Java 18 (preview
-featues enabled); its web server specifically — with [Javalin].
+featues enabled); its web server specifically—with [Javalin].
 
 The client is built with TypeScript + [SolidJS][Solid].
 
