@@ -44,8 +44,7 @@ dev {
 
 The config file’s shape is defined in [`config/config.spec.hocon`][config-spec]
 ([specification format reference][config-spec-ref]). This file is used as the
-basis for generating the
-[`src/main/java/io/github/kamitejp/config/Config.java`] file (not checked in to VCS),
+basis for generating the `src/main/java/io/github/kamitejp/config/Config.java` file (not checked in to VCS),
 which therefore must be done every time the specification file changes.
 To generate the `Config.java`, run:
 
