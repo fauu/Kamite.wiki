@@ -5,6 +5,9 @@ featues enabled); its web server specifically — with [Javalin].
 
 The client is built with TypeScript + [SolidJS][Solid].
 
+[Javalin]: https://github.com/javalin/javalin
+[Solid]: https://www.solidjs.com/
+
 ### Running for development
 
 To compile and run the *backend*, run:
@@ -63,14 +66,14 @@ fixed yet.
 `make lint-ts`\
 Typechecks the TypeScript code and lints it with eslint.
 
-[config-spec]: /fauu/Kamite/config/config.spec.hocon
+[config-spec]: /fauu/Kamite/blob/master/config/config.spec.hocon
 [config-spec-ref]: https://github.com/carueda/tscfg/blob/main/README.md#configuration-spec
-[config-java]: /fauu/Kamite/src/main/java/io/github/kamitejp/config/Config.java
+[config-java]: /fauu/Kamite/blob/master/src/main/java/io/github/kamitejp/config/Config.java
 [PMD]: https://pmd.github.io/latest/
 
 # Docs
 
-[`README.md`](/fauu/Kamite/README.md) and [`CHANGELOG.md`](/fauu/Kamite/CHANGELOG.md) are linted with
+[`README.md`](/fauu/Kamite/blob/master/README.md) and [`CHANGELOG.md`](/fauu/Kamite/blob/master/CHANGELOG.md) are linted with
 [markdownlint] (`make lint-docs`).
 
 The Readme’s table of contents is generated with [mdtoc.rb].
@@ -85,6 +88,6 @@ The C++ source for the *Kamite Send* Textractor extension is placed under the
 command is specified in the `textractor` target in the [`Makefile`][makefile].
 [Zig] is used for compilation and linking.
 
-[textractor-kamite-send-src]: /fauu/Kamite/extra/textractor/src
+[textractor-kamite-send-src]: /fauu/Kamite/blob/master/extra/textractor/src
 [Zig]: https://ziglang.org/
-[makefile]: /fauu/Kamite/Makefile
+[makefile]: /fauu/Kamite/blob/master/Makefile
