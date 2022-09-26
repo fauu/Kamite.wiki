@@ -8,7 +8,7 @@ The client is built with TypeScript + [SolidJS][Solid].
 [Javalin]: https://github.com/javalin/javalin
 [Solid]: https://www.solidjs.com/
 
-## Running for development
+# Running for development
 
 To compile and run the *backend*, run:
 
