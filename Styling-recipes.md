@@ -1,0 +1,57 @@
+Below are examples of style customizations for the Kamite web browser client. They are CSS styles that are read from the `custom.css` file at the root of the [config
+directory](https://github.com/fauu/Kamite/#config).
+
+# “Current chunk” font size
+
+```css
+:root {
+  --chunk-font-size: 1.5rem;
+  --chunk-line-height: 1.4;
+}
+#chunk-label rt {
+  font-size: 0.85rem; /* Furigana font size */
+}
+```
+
+# Black theme
+
+<p align="center">
+<img alt="Kamite black theme" src="https://user-images.githubusercontent.com/4130634/197248754-96468c44-fd58-479c-8bd5-c7e20668269a.png" />
+</p>
+
+```css
+:root {
+  --color-bgm2: #080706;
+  --color-bgm1: #0a0908;
+  --color-bg: #1d1c1a;
+  --color-bg-hl: #252422;
+  --color-bg2: #2d2c2a;
+  --color-bg2-hl: #363431;
+  --color-bg3: #3e3c39;
+  --color-bg3-hl: #464441;
+  --color-bg4: #4e4c49;
+  --color-med: #5e5c59;
+  --color-med2: #6e6c6a;
+  --color-med3: #7f7b79;
+  --color-fg: #e6e6e6;
+  --color-fg2: #e6dcd1;
+  --color-fg3: #d1ccc6;
+  --color-fg4: #b0aca7;
+  --color-fg5: #8c8886;
+  --color-accA: #fffc63;
+  --color-accA2: #cfcd5d;
+  --color-accB: #ee98d0;
+  --color-accB2: #9a5984;
+  --color-accB2-hl: #a85f8f;
+  --color-accC: #b5b183;
+  --color-success: #81c220;
+  --color-warning: #a18236;
+  --color-warning-hl: #b59136;
+  --color-error: #ba281d;
+  --color-error2: #a13d36;
+  --color-error2-hl: #b53e36;
+}
+```
+
+*Note: for the theme to also apply to embedded DeepL, jpdb, etc. frames, the above colour definitions must also be pasted into the corresponding [`.user.js` scripts](https://github.com/fauu/Kamite/#lookups).*
+
