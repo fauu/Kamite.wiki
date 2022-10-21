@@ -16,7 +16,7 @@ To compile and run the *backend*, run:
 DEV=1 mvn compile exec:java -Dexec.args='--debug --controlWindow=false'
 ```
 
-This requires Java 18.
+This requires Java 19.
 
 To compile and run the *client*, run:
 
