@@ -1,4 +1,4 @@
-> For more, see also [[Mining recipes]] and [[OCR recipes]].
+> For more, see [[Mining recipes]] and [[OCR recipes]].
 
 # Cleanly launch/close a VN + Textractor + Kamite in a single terminal window
 
