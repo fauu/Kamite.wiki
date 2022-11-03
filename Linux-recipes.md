@@ -1,3 +1,5 @@
+> For more, see also [Mining recipes](Mining recipes) and [OCR recipes](OCR recipes).
+
 # Cleanly launch/close a VN + Textractor + Kamite in a single terminal window
 
 A template of a bash script to launch multiple programs that does not leave behind background processes when terminated with <kbd>Ctrl</kbd> + <kbd>C</kbd>.
