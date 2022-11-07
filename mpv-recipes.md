@@ -1,3 +1,10 @@
-# Auto-pausing at the start/end of subtitles
+<!-- vim: set textwidth=80 colorcolumn=80: -->
+<!-- markdownlint-configure-file
+{
+  "first-line-heading": { "level": 2 }
+}
+-->
 
-See https://github.com/fauu/Kamite#tip-auto-pausing-at-the-startend-of-subtitles.
+## Auto-pausing at the start/end of subtitles
+
+See <https://github.com/fauu/Kamite#tip-auto-pausing-at-the-startend-of-subtitles>.

@@ -7,8 +7,8 @@
 
 ## Technology
 
-Kamite’s backend (including the control window GUI) is built with Java 19 (preview
-featues enabled); its web server specifically—with [Javalin].
+Kamite’s backend (including the control window GUI) is built with Java 19
+(preview featues enabled); its web server specifically—with [Javalin].
 
 The client is built with TypeScript + [SolidJS][Solid].
 
@@ -101,4 +101,3 @@ command is specified in the `textractor` target in the [`Makefile`][makefile].
 [textractor-kamite-send-src]: /fauu/Kamite/blob/master/extra/textractor/src
 [Zig]: https://ziglang.org/
 [makefile]: /fauu/Kamite/blob/master/Makefile
-

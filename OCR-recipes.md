@@ -1,4 +1,12 @@
-# Quickly trigger OCR with mouse hot corners (Linux/wlroots)
+<!-- vim: set textwidth=80 colorcolumn=80: -->
+<!-- markdownlint-configure-file
+{
+  "first-line-heading": { "level": 2 },
+  "line-length": { "code_blocks": false }
+}
+-->
+
+## Quickly trigger OCR with mouse hot corners (Linux/wlroots)
 
 When not using a manga viewer with Kamite integration, a good alternative to
 clicking buttons in Kamite or using keyboard shortcuts for issuing OCR commands

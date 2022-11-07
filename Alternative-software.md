@@ -1,4 +1,12 @@
-# Anime/video
+<!-- vim: set textwidth=80 colorcolumn=80: -->
+<!-- markdownlint-configure-file
+{
+  "first-line-heading": { "level": 2 },
+  "no-inline-html": false
+}
+-->
+
+## Anime/video
 
 <dl>
   <dt><a href="https://ripose-jp.github.io/Memento/">Memento</a></dt>
@@ -14,7 +22,7 @@
   <dd>A pop-up dictionary program that can track known words.</dd>
 </dl>
 
-# Manga
+## Manga
 
 <dl>
   <dt><a href="https://github.com/kha-white/mokuro">mokuro</a></dt>
@@ -41,10 +49,10 @@
   <dd>A simple Linux/Xorg OCR-to-clipboard script using “Manga OCR”.</dd>
 </dl>
 
-# Visual novels / games
+## Visual novels / games
 
-Kamite’s own [Region OCR](/fauu/Kamite/#region-ocr) is provided as an alternative to 
-Textractor for games. Some other alternatives are:
+Kamite’s own [Region OCR](/fauu/Kamite/#region-ocr) is provided as an alternative
+to Textractor for games. Some other alternatives are:
 
 <dl>
   <dt><a href="https://github.com/mathewthe2/Game2Text-Lightning">Game2Text-Lightning</a></dt>

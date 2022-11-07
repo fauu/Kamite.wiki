@@ -1,4 +1,11 @@
-# `ocr_` commands
+<!-- vim: set textwidth=80 colorcolumn=80: -->
+<!-- markdownlint-configure-file
+{
+  "first-line-heading": { "level": 2 }
+}
+-->
+
+## `ocr_` commands
 
 Text recognition commands.
 
@@ -34,7 +41,7 @@ Kamite OCRs as is the image supplied as base64 string encoded from image bytes
 
 [gomicsv-kamite-src]: https://github.com/fauu/gomicsv/blob/master/kamite.go
 
-# `player_` commands
+## `player_` commands
 
 Commands for controlling the connected media player.
 
@@ -52,19 +59,19 @@ Seeks forward by 1 second.
 **`seek-start-sub`**\
 Seeks to the start of the current subtitle.
 
-# `character-counter_` commands
+## `character-counter_` commands
 
 **`toogle-freeze`**
 
 **`reset`**
 
-# `session-timer_` commands
+## `session-timer_` commands
 
 **`toogle-pause`**
 
 **`reset`**
 
-# `chunk_` commands
+## `chunk_` commands
 
 **`show`** `(chunk: string)`
 

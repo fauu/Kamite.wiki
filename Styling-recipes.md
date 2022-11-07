@@ -1,7 +1,16 @@
-Below are examples of style customizations for the Kamite web browser client. They are CSS styles that are read from the `custom.css` file at the root of the [config
-directory](https://github.com/fauu/Kamite/#config).
+<!-- vim: set textwidth=80 colorcolumn=80: -->
+<!-- markdownlint-configure-file
+{
+  "first-line-heading": false,
+  "no-inline-html": false
+}
+-->
 
-# “Current chunk” font size
+Below are examples of style customizations for the Kamite web browser client.
+They are CSS styles that are read from the `custom.css` file at the root of the
+[config directory](https://github.com/fauu/Kamite/#config).
+
+## “Current chunk” font size
 
 ```css
 :root {
@@ -13,11 +22,13 @@ directory](https://github.com/fauu/Kamite/#config).
 }
 ```
 
-# Black theme
+## Black theme
 
+<!-- markdownlint-capture --><!-- markdownlint-disable -->
 <p align="center">
 <img alt="Kamite black theme" src="https://user-images.githubusercontent.com/4130634/197248754-96468c44-fd58-479c-8bd5-c7e20668269a.png" />
 </p>
+<!-- markdownlint-restore -->
 
 ```css
 :root {
@@ -53,5 +64,6 @@ directory](https://github.com/fauu/Kamite/#config).
 }
 ```
 
-*Note: for the theme to also apply to embedded DeepL, jpdb, etc. frames, the above colour definitions must also be pasted into the corresponding [`.user.js` scripts](https://github.com/fauu/Kamite/#lookups).*
-
+*Note: for the theme to also apply to embedded DeepL, jpdb, etc. frames, the
+above colour definitions must also be pasted into the corresponding
+[`.user.js` scripts](https://github.com/fauu/Kamite/#lookups).*

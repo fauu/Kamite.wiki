@@ -1,4 +1,12 @@
-# Anacreon’s mpv script
+<!-- vim: set textwidth=80 colorcolumn=80: -->
+<!-- markdownlint-configure-file
+{
+  "first-line-heading": { "level": 2 },
+  "no-inline-html": false
+}
+-->
+
+## Anacreon’s mpv script
 
 Kamite works well with [Anacreon’s mpv script][anacreon-mpv] used for
 automatically enhancing [Anki] cards with video-derived content. After creating
@@ -9,7 +17,7 @@ Kamite’s history window before pressing <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
 [Anki]: https://apps.ankiweb.net/
 
-## Troubleshooting “ERR: Line not found…”
+### Troubleshooting “ERR: Line not found…”
 
 Sometimes this error can be caused by a slight formatting correction that Kamite
 can apply to incoming text. However, every time Kamite makes such modifications,
@@ -24,7 +32,7 @@ The corrections on the side of Kamite can also be disabled by setting the
 If the error persists, make sure you are copying the entire chunk, or, if there
 are multiple of them, that they are consecutive in the video’s subtitles.
 
-## For Wayland users
+### For Wayland users
 
 Anacreon’s mpv script needs a slight modification to work on Wayland. In
 function `get_clipboard()`, replace
@@ -46,11 +54,11 @@ This requires [wl-clipboard] to be installed.
 [anacreon-mpv]: https://animecards.site/minefromanime/#anacreon-mpv-script
 [wl-clipboard]: https://github.com/bugaevc/wl-clipboard
 
-# Screenshot script (Linux/wlroots and Xorg)
+## Screenshot script (Linux/wlroots and Xorg)
 
-The [`contrib/anki-screenshot.sh`](/fauu/Kamite/blob/master/contrib/anki-screenshot.sh) script (for
-Linux/wlroots and Xorg) is convenient for enhancing mined cards with images. 
-When executed, it uses an external program to take a screenshot of a
+The [`contrib/anki-screenshot.sh`](/fauu/Kamite/blob/master/contrib/anki-screenshot.sh)
+script (for Linux/wlroots and Xorg) is convenient for enhancing mined cards with
+images. When executed, it uses an external program to take a screenshot of a
 screen area (either user-selected or defined earlier), scales it down to a
 configured size, converts it to the storage-efficient WebP format, and adds it
 to the latest Anki card.
