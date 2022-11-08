@@ -31,3 +31,16 @@ wait
 ```
 
 Credit: <https://spin.atomicobject.com/2017/08/24/start-stop-bash-background-process/>.
+
+## Watch clipboard, send text to Kamite, automatically look up with DeepL (wlroots)
+
+```sh
+#!/usr/bin/env bash
+
+CMD_ENDPOINT="localhost:4110/cmd"
+
+wl-paste --watch bash -c \
+  "xargs -r -0 -I{} curl -i -X POST -d '{\"chunk\":\"{}\"}' $CMD_ENDPOINT/chunk/show;
+   sleep 0.1;
+   curl -i -X POST -d '{\"targetSymbol\":\"DEP\"}' $CMD_ENDPOINT/misc/lookup";
+```
