@@ -42,5 +42,5 @@ CMD_ENDPOINT="localhost:4110/cmd"
 wl-paste --watch bash -c \
   "xargs -r -0 -I{} curl -i -X POST -d '{\"chunk\":\"{}\"}' $CMD_ENDPOINT/chunk/show;
    sleep 0.1;
-   curl -i -X POST -d '{\"targetSymbol\":\"DEP\"}' $CMD_ENDPOINT/misc/lookup";
+   curl -i -X POST -d '{\"targetSymbol\":\"DEP\"}' $CMD_ENDPOINT/misc/lookup"
 ```
