@@ -10,18 +10,6 @@ Below are examples of style customizations for the Kamite web browser client.
 They are CSS styles that are read from the `custom.css` file at the root of the
 [config directory](https://github.com/fauu/Kamite/#config).
 
-## “Current chunk” font size
-
-```css
-:root {
-  --chunk-font-size: 1.5rem;
-  --chunk-line-height: 1.4;
-}
-#chunk-label rt {
-  font-size: 0.85rem; /* Furigana font size */
-}
-```
-
 ## Black theme
 
 <!-- markdownlint-capture --><!-- markdownlint-disable -->
@@ -67,3 +55,47 @@ They are CSS styles that are read from the `custom.css` file at the root of the
 *Note: for the theme to also apply to embedded DeepL, jpdb, etc. frames, the
 above colour definitions must also be pasted into the corresponding
 [`.user.js` scripts](https://github.com/fauu/Kamite/#lookups).*
+
+## Font faces
+
+```css
+:root {
+  --font-ui: 'Segoe UI';
+  --font-jp: Meiryo;
+}
+```
+
+## “Current chunk” font sizing
+
+```css
+:root {
+  --chunk-font-size: 1.5rem;
+
+  /* The default scaling is `1.0`. Note that furigana also scales with
+  `--chunk-font-size` */
+  --chunk-furigana-font-scale: 1.2;
+}
+```
+
+There is also additional dynamic downscaling applied to the furigana text. If
+you wish to override it, you can set the furigana font size directly instead of
+using the variables above, like so:
+
+```css
+#chunk-label rt {
+  font-size: 0.85rem;
+}
+```
+
+## “Current chunk” font weight
+
+```css
+:root {
+  --chunk-font-weight: 300;
+  --chunk-furigana-font-weight: 300;
+}
+```
+
+This would change the respective fonts to a thinner variant. **Note that it
+will not work by itself by default**, because a thinner variant of the default
+font is not included with the program.
