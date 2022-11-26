@@ -107,13 +107,15 @@ of the most recently added Anki card. For example, the following invocation:
 
 will let you edit the field named *Glossary*.
 
-Below is an example script that combines this script with the
-`anki-screenshot.sh` script, to be used directly after mining from a VN / game.
-The script updates the Anki note picture with a screenshot, sets the *Sentence*
-field to the text provided as the first argument (the script is intended to be
-executed as a Kamite custom command with the first positional parameter set to
-`{effectiveText}`), and then displays a window allowing to edit the *Glossary*
-field.
+### Combined use example
+
+Below is an example script that combines this script with [the
+`anki-screenshot.sh` script](#screenshot-script-linuxwlroots-and-xorg), to be
+used directly after mining from a VN / game. The example script updates the Anki
+note picture with a screenshot, sets the *Sentence* field to the text provided
+as the first argument (the script is intended to be executed as a Kamite custom
+command with the first positional parameter set to `{effectiveText}`), and
+lastly, displays a window allowing to edit the *Glossary* field.
 
 ```sh
 #!/usr/bin/env bash
