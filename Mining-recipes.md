@@ -95,7 +95,7 @@ selected manually each time for the screenshot (use the script’s `-g` option).
 See near the top of the script file for the list of required dependencies and
 for the configuration options.
 
-## Quick Anki field edit script (Linux/wlroots and Xorg)
+## Quick Anki field edit script (Linux)
 
 The [`contrib/anki-latest-edit-field.sh`](/fauu/Kamite/blob/master/contrib/anki-latest-edit-field.sh)
 script will display a window allowing to edit the text in the specifield field
