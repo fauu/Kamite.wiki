@@ -125,6 +125,6 @@ EDIT_FIELD="Glossary"
 
 if anki-screenshot.sh -g "$SCREENSHOT_GEOMETRY" -s "$1"; then
   sleep 0.5
-  anki-lastest-edit-field.sh "$EDIT_FIELD"
+  anki-latest-edit-field.sh "$EDIT_FIELD"
 fi
 ```
