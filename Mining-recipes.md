@@ -97,6 +97,10 @@ for the configuration options.
 
 ## Quick Anki field edit script (Linux)
 
+<p align="center">
+<img alt="Quick Anki field edit window" src="https://user-images.githubusercontent.com/4130634/204103243-bc2eb5b6-7293-41d3-8af9-cf78045a6d83.png" />
+</p>
+
 The [`contrib/anki-latest-edit-field.sh`](/fauu/Kamite/blob/master/contrib/anki-latest-edit-field.sh)
 script will display a window allowing to edit the text in the specifield field
 of the most recently added Anki card. For example, the following invocation:
