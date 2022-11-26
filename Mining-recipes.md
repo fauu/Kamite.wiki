@@ -57,11 +57,10 @@ This requires [wl-clipboard] to be installed.
 ## Screenshot script (Linux/wlroots and Xorg)
 
 The [`contrib/anki-screenshot.sh`](/fauu/Kamite/blob/master/contrib/anki-screenshot.sh)
-script (for Linux/wlroots and Xorg) is convenient for enhancing mined cards with
-images. When executed, it uses an external program to take a screenshot of a
-screen area (either user-selected or defined earlier), scales it down to a
-configured size, converts it to the storage-efficient WebP format, and adds it
-to the latest Anki card.
+script is convenient for enhancing mined cards with images. When executed, it
+uses an external program to take a screenshot of a screen area (either
+user-selected or defined earlier), scales it down to a configured size, converts
+it to the storage-efficient WebP format, and adds it to the latest Anki card.
 
 The script also takes an optional parameter whose value will be inserted into
 the latest card’s Sentence field. This can be used to automatically update the
@@ -95,3 +94,35 @@ selected manually each time for the screenshot (use the script’s `-g` option).
 
 See near the top of the script file for the list of required dependencies and
 for the configuration options.
+
+## Quick Anki field edit script (Linux/wlroots and Xorg)
+
+The [`contrib/anki-latest-edit-field.sh`](/fauu/Kamite/blob/master/contrib/anki-latest-edit-field.sh)
+script will display a window allowing to edit the text in the specifield field
+of the most recently added Anki card. For example, the following invocation:
+
+```sh
+./anki-latest-edit-field.sh "Glossary"
+```
+
+will let you edit the field named *Glossary*.
+
+Below is an example script that combines this script with the
+`anki-screenshot.sh` script, to be used directly after mining from a VN / game.
+The script updates the Anki note picture with a screenshot, sets the *Sentence*
+field to the text provided as the first argument (the script is intended to be
+executed as a Kamite custom command with the first positional parameter set to
+`{effectiveText}`), and then displays a window allowing to edit the *Glossary*
+field.
+
+```sh
+#!/usr/bin/env bash
+
+SCREENSHOT_GEOMETRY="X,Y WxH" # !!!
+EDIT_FIELD="Glossary"
+
+if anki-screenshot.sh -g "$SCREENSHOT_GEOMETRY" -s "$1"; then
+  sleep 0.5
+  anki-lastest-edit-field.sh "$EDIT_FIELD"
+fi
+```
