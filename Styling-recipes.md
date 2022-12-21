@@ -42,6 +42,7 @@ They are CSS styles that are read from the `custom.css` file at the root of the
   --color-accB: #ee98d0;
   --color-accB2: #9a5984;
   --color-accB2-hl: #a85f8f;
+  --color-accB2-hl2: #b26999;
   --color-accC: #b5b183;
   --color-success: #81c220;
   --color-warning: #a18236;
