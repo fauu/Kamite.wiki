@@ -7,8 +7,10 @@
 -->
 
 Below are examples of style customizations for the Kamite web browser client.
-They are CSS styles that are read from the `custom.css` file at the root of the
-[config directory](https://github.com/fauu/Kamite/#config).
+They are CSS styles that are read from the `custom.css` file directly under your
+[config directory](https://github.com/fauu/Kamite/#config). To apply your
+customizations, save the `custom.css` file and refresh Kamite’s client browser
+tab.
 
 ## Black theme
 
