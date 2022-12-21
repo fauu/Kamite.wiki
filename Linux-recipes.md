@@ -24,7 +24,7 @@ export LANG="ja_JP.UTF-8"
 
 TZ="JAPAN" \
   wine start /exec "/path/to/vn/VN.lnk" &
-kamite --profile=vn --controlWindow=false &
+kamite --profile=vn --controlWindow=no &
 wine "/path/to/textractor/Textractor.exe" &
 
 wait

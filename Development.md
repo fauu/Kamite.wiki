@@ -20,7 +20,7 @@ The client is built with TypeScript + [SolidJS][Solid].
 To compile and run the *backend*, run:
 
 ```sh
-DEV=1 mvn compile exec:java -Dexec.args='--debug --controlWindow=false'
+DEV=1 mvn compile exec:java -Dexec.args='--debug --controlWindow=no'
 ```
 
 This requires Java 19.

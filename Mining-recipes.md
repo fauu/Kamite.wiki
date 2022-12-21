@@ -27,7 +27,7 @@ history action palettes or under the keyboard shortcut <kbd>Ctrl</kbd> +
 <kbd>Alt</kbd> + <kbd>C</kbd>.
 
 The corrections on the side of Kamite can also be disabled by setting the
-[config](/fauu/Kamite/#config) key `chunk.correct` to `false`.
+[config](/fauu/Kamite/#config) key `chunk.correct` to `no`.
 
 If the error persists, make sure you are copying the entire chunk, or, if there
 are multiple of them, that they are consecutive in the video’s subtitles.
