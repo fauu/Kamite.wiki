@@ -93,11 +93,10 @@ The Readme’s table of contents is generated with [mdtoc.rb].
 
 ## Textractor extension
 
-The C++ source for the *Kamite Send* Textractor extension is placed under the
+The C++ source for the *Kamite Send* Textractor extension is in the
 [`extra/textractor/src`][textractor-kamite-send-src] directory. The build
-command is specified in the `textractor` target in the [`Makefile`][makefile].
-[Zig] is used for compilation and linking.
+commands are specified under the `textractor` target in the
+[`Makefile`][makefile].
 
 [textractor-kamite-send-src]: /fauu/Kamite/blob/master/extra/textractor/src
-[Zig]: https://ziglang.org/
 [makefile]: /fauu/Kamite/blob/master/Makefile
