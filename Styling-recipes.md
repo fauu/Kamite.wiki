@@ -102,3 +102,15 @@ using the variables above, like so:
 This would change the respective fonts to a thinner variant. **Note that it
 will not work by itself by default**, because a thinner variant of the default
 font is not included with the program.
+
+## “Current chunk” line height
+
+*(Since version 0.11)*
+
+```css
+:root {
+  /* The default scaling is 1.0. Higher values increase the line height and
+    lower values decrease it */
+  --chunk-line-height-scale: 0.9;
+}
+```
