@@ -105,8 +105,6 @@ font is not included with the program.
 
 ## “Current chunk” line height
 
-*(Since version 0.11)*
-
 ```css
 :root {
   /* The default scaling is 1.0. Higher values increase the line height and
