@@ -44,3 +44,57 @@ wl-paste --watch bash -c \
    sleep 0.1;
    curl -i -X POST -d '{\"targetSymbol\":\"DEP\"}' $CMD_ENDPOINT/misc/lookup"
 ```
+
+## Read text from Kamite aloud using Microsoft’s TTS
+
+The [`contrib/edge-tts-cached.sh`](/fauu/Kamite/blob/master/contrib/edge-tts-cached.sh)
+script is a wrapper for the [edge-tts] Python module, which can send text to
+Microsoft’s freely-accessible TTS API and receive an audio file with the text
+spoken by a synthesized voice. The script then plays the audio using `mpv`.
+
+The added value of the script over bare `edge-tts` is that it saves locally the
+most recent audio response with the correspoding request text, so that repeated
+consecutive requests for the same string of text are served directly from the
+local audio file instead of being re-requested from the API.
+
+Setup:
+
+1. Install [mpv] and [edge-tts] (e.g., `pipx install edge-tts` or `paru -S python-edge-tts`)
+
+    Test the TTS service and playback:
+
+    ```sh
+    edge-playback --voice ja-JP-NanamiNeural --text "かみて"
+    ```
+
+1. Download [`contrib/edge-tts-cached.sh`](/fauu/Kamite/blob/master/contrib/edge-tts-cached.sh)
+  and set it as executable.
+
+1. Set up a Kamite custom command that will run the wrapper script with Kamite’s
+  effective text as an argument:
+
+    In Kamite [config](/fauu/Kamite/#config):
+
+    ```sh
+    commands: {
+      custom: [
+        ${CUSTOM_COMMANDS.say}
+      ]
+    }
+
+    CUSTOM_COMMANDS: {
+      say {
+        symbol: SAY
+        name: Say with TTS
+        command: ["/path/to/edge-tts-cached.sh", "ja-JP-NanamiNeural", "{effectiveText}"]
+      }
+    }
+    ```
+
+With this setup, a button labelled `SAY` will appear in Kamite's command
+palette, that, upon click, will cause the current chunk to be read aloud (or a
+part of it, if text selection present; or multiple chunks combined, if there
+is a selection in the Chunk History tab).
+
+[mpv]: https://mpv.io
+[edge-tts]: https://github.com/rany2/edge-tts
