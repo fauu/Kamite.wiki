@@ -53,9 +53,9 @@ Microsoft’s freely-accessible TTS API and receive an audio file with the text
 spoken by a synthesized voice. The script then plays the audio using `mpv`.
 
 The added value of the script over bare `edge-tts` is that it saves locally the
-most recent audio response with the correspoding request text, so that repeated
-consecutive requests for the same string of text are served directly from the
-local audio file instead of being re-requested from the API.
+most recent audio response with the correspoding request text, so that
+subsequent consecutive requests for the same string of text are served directly
+from the local audio file instead of being re-requested from the API.
 
 Setup:
 
@@ -83,7 +83,7 @@ Setup:
     }
 
     CUSTOM_COMMANDS: {
-      say {
+      say: {
         symbol: SAY
         name: Say with TTS
         command: ["/path/to/edge-tts-cached.sh", "ja-JP-NanamiNeural", "{effectiveText}"]
