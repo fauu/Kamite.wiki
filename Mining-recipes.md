@@ -58,12 +58,12 @@ This requires [wl-clipboard] to be installed.
 
 The [`contrib/anki-screenshot.sh`](/fauu/Kamite/blob/master/contrib/anki-screenshot.sh)
 script is convenient for enhancing mined cards with images. When executed, it
-uses an external program to take a screenshot of a screen area (either
-user-selected or defined earlier), scales it down to a configured size, converts
-it to the storage-efficient WebP format, and adds it to the latest Anki card.
+uses an external program to take a screenshot of a screen area, scales it down
+to a configured size, converts it to the storage-efficient WebP format, and adds
+it to the latest Anki card.
 
-The script also takes an optional parameter whose value will be inserted into
-the latest card’s Sentence field. This can be used to automatically update the
+The script also takes an optional parameter whose value is inserted into the
+latest card’s Sentence field. This can be used to automatically update the
 card with text present in Kamite. Below is a [config](/fauu/Kamite/#config)
 excerpt illustrating how to achieve this.
 
@@ -88,12 +88,46 @@ that will execute the Anki Screenshot script, supplying it with Kamite’s
 `effectiveText` (see
 [Custom commands](/fauu/Kamite/#custom-commands-launching-external-executables)).
 
-When using the script for visual novels / games, you may supply an appropriate
-screen area definition, so that the game’s display area does not have to be
-selected manually each time for the screenshot (use the script’s `-g` option).
-
 See near the top of the script file for the list of required dependencies and
 for the configuration options.
+
+### Screenshot area definition modes
+
+#### Manual selection
+
+By default, the script prompts for a screenshot area selection each time it is
+invoked.
+
+#### Pre-defined geometry
+
+With the `-g` option, a definition of the screenshot area rectangle can be
+supplied to the script. See near the top of the script file for details.
+
+#### Capture window by name
+
+> **Note**
+> On Wayland, the following option is only available for Sway. (Xorg is also
+> supported.)
+
+The screenshot area can also be determined automatically at each invocation,
+based on the provided name of the program window that is to be captured: The `-w`
+option takes a regular expression used to pick a window whose geometry
+determines the screenshot area. (See near the top of the script file for details
+of all the options.)
+
+##### Trim black bars
+
+For programs whose content does not fully adapt to their window size, capturing
+the entire window might result in capturing undesirable black bars. To deal with
+this, there is the option `-r`, which takes the aspect ratio of the actual
+content; the content is assumed to cover a rectangle of the specified
+proportions centered within the program window. When the option is present, the
+screenshot area is narrowed to just that content area.
+
+##### The offset option
+
+There is also the `-o` option, which narrows the window area using the specified
+offsets, allowing, e.g., for omitting menu bars from the screenshots.
 
 ## Quick Anki field edit script (Linux)
 
