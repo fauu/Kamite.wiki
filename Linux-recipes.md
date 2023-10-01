@@ -140,3 +140,8 @@ effective chunk to appear next to the current chunk.
 
 Alternatively, the script can be made to run automatically each time a new
 chunk is added (see the `kamite-deeplx.sh` script header for instructions).
+
+When explicitly requesting each translation, you might be interested in
+disabling the mechanism where the translation must be revealed by hovering it
+with the mouse. Currently, this can be
+[achieved through styling customization](https://github.com/fauu/Kamite/wiki/Styling-recipes#always-reveal-chunk-translation).

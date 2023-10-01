@@ -112,3 +112,14 @@ font is not included with the program.
   --chunk-line-height-scale: 0.9;
 }
 ```
+
+## Always reveal chunk translation
+
+```css
+/* .profile-vn #chunk-translation { - use this line instead to only enable it
+                                      for `vn` profile, for example */
+#chunk-translation {
+  filter: none;
+  text-shadow: none;
+}
+```
