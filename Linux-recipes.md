@@ -98,3 +98,45 @@ is a selection in the Chunk History tab).
 
 [mpv]: https://mpv.io
 [edge-tts]: https://github.com/rany2/edge-tts
+
+# Translate text with DeepL through DeepLX
+
+This is a faster and cleaner alternative to embedding the DeepL website as a
+Kamite lookup target. It uses [DeepLX](https://github.com/OwO-Network/DeepLX),
+but it could easily be adapted to use another, similar tool, as long as this
+tool can be called from a Bash script.
+
+1. Download the
+   [`contrib/kamite-deeplx.sh`](/fauu/Kamite/blob/master/contrib/kamite-deeplx.sh)
+   script (and the required dependencies—read the bottom of the script header)
+   and set it as executable.
+
+1. Set up a Kamite custom command that will run the script with Kamite’s
+   effective text as an argument:
+
+    In Kamite [config](/fauu/Kamite/#config):
+
+    ```sh
+    commands: {
+      custom: [
+        ${CUSTOM_COMMANDS.deeplx}
+      ]
+    }
+
+    CUSTOM_COMMANDS: {
+      deeplx: {
+        symbol: DEP
+        name: DeepL lookup
+        command: ["/path/to/kamite-deeplx.sh", "EN", "{effectiveText}"]
+      }
+    }
+    ```
+
+1. Start DeepLX in the background.
+
+With this setup, a button labelled `DEP` will appear in Kamite's command
+palette, that, upon click, will cause a DeepL translation of the current
+effective chunk to appear next to the current chunk.
+
+Alternatively, the script can be made to run automatically each time a new
+chunk is added (see the `kamite-deeplx.sh` script header for instructions).
