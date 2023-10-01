@@ -116,8 +116,8 @@ font is not included with the program.
 ## Always reveal chunk translation
 
 ```css
-/* .profile-vn #chunk-translation { - use this line instead to only enable it
-                                      for `vn` profile, for example */
+/* .profile-vn #chunk-translation { - use this line instead to only reveal it
+                                      for the `vn` profile, for example */
 #chunk-translation {
   filter: none;
   text-shadow: none;
